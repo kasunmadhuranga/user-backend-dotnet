@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../build/User-backend-DotNet.props" />
-</Project>

@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../buildMultiTargeting/User-backend-DotNet.props" />
-</Project>
